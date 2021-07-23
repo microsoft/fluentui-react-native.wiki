@@ -6,7 +6,7 @@
 **Getting Started**
 * [Fluent UI React Native](https://github.com/nabil-k/fluentui-react-native/blob/master/README.md)
 * [Principles](https://github.com/microsoft/fluentui-react-native/blob/master/PRINCIPLES.MD)
-* [FAQ](https://github.com/nabil-k/fluentui-react-native/wiki/FAQ)
+* [FAQ](https://github.com/microsoft/fluentui-react-native/wiki/FAQ)
 
 **Contributing**
 * [Contributing](https://github.com/microsoft/fluentui-react-native/blob/master/CONTRIBUTING.md)
