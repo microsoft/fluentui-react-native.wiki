@@ -1,10 +1,10 @@
-**[Home](https://github.com/nabil-k/fluentui-react-native/wiki)**  
+**[Home](https://github.com/microsoft/fluentui-react-native/wiki)**  
 **[Status of Controls](https://github.com/microsoft/fluentui-react-native/wiki/Status-of-Controls)**  
 **[Controls Documentation](https://developer.microsoft.com/en-us/fluentui#/controls/crossplatform)**
 ***
 
 **Getting Started**
-* [Fluent UI React Native](https://github.com/nabil-k/fluentui-react-native/blob/master/README.md)
+* [Fluent UI React Native](https://github.com/microsoft/fluentui-react-native/blob/master/README.md)
 * [Principles](https://github.com/microsoft/fluentui-react-native/blob/master/PRINCIPLES.MD)
 * [FAQ](https://github.com/microsoft/fluentui-react-native/wiki/FAQ)
 
