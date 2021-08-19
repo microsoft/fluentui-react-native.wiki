@@ -34,7 +34,7 @@
 * [Checkbox](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Checkbox.mdx)
 * [Button](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Button.mdx)
 * [Link](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Link.mdx)
-* [RadiGroup](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.mdx)
+* [RadioGroup](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.mdx)
 * [Separator](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Separator.mdx)
 
 **External Resources**
