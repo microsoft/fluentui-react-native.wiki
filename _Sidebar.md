@@ -1,5 +1,4 @@
 **[Home](https://github.com/microsoft/fluentui-react-native/wiki)**  
-**[Status of Controls](https://github.com/microsoft/fluentui-react-native/wiki/Status-of-Controls)**  
 **[Controls Documentation](https://developer.microsoft.com/en-us/fluentui#/controls/crossplatform)**
 ***
 
