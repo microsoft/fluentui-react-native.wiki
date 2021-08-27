@@ -10,7 +10,7 @@
 **Contributing**
 * [Contributing](https://github.com/microsoft/fluentui-react-native/blob/master/CONTRIBUTING.md)
 * [Authoring a Fluent Native Control](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/README.md)
-* [@fluentui/framework](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/README.MD)
+* [Docs for @fluentui/framework](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/README.MD)
 * [Theming](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Theming/Basics.md)
 * [Code of Conduct](https://github.com/microsoft/fluentui-react-native/blob/master/CODE_OF_CONDUCT.md)
 
