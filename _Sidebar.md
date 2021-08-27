@@ -10,7 +10,12 @@
 **Contributing**
 * [Contributing](https://github.com/microsoft/fluentui-react-native/blob/master/CONTRIBUTING.md)
 * [Authoring a Fluent Native Control](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/README.md)
-* [For getting started with @fluentui/framework](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/README.MD)
+* [@fluentui/framework](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/README.MD)
+  * [use-styling](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/use-styling/README.md)
+  * [use-slots](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/use-slot/README.md)
+  * [theme](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/theme/README.md)
+  * [merge-props](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/merge-props/README.md)
+  * [memo-cache](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/memo-cache/README.md)
 * [Theming](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Theming/Basics.md)
 * [Code of Conduct](https://github.com/microsoft/fluentui-react-native/blob/master/CODE_OF_CONDUCT.md)
 
