@@ -10,12 +10,12 @@
 **Contributing**
 * [Contributing](https://github.com/microsoft/fluentui-react-native/blob/master/CONTRIBUTING.md)
 * [Authoring a Fluent Native Control](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/README.md)
-* [@fluentui/framework](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/README.MD)
-  * [use-styling](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/use-styling/README.md)
-  * [use-slots](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/use-slot/README.md)
-  * [theme](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/theme/README.md)
-  * [merge-props](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/merge-props/README.md)
-  * [memo-cache](https://github.com/nabil-k/fluentui-react-native/blob/master/packages/framework/memo-cache/README.md)
+* [@fluentui/framework](https://github.com/microsoft/fluentui-react-native/blob/master/packages/framework/README.MD)
+  * [use-styling](https://github.com/microsoft/fluentui-react-native/blob/master/packages/framework/use-styling/README.md)
+  * [use-slots](https://github.com/microsoft/fluentui-react-native/blob/master/packages/framework/use-slot/README.md)
+  * [theme](https://github.com/microsoft/fluentui-react-native/blob/master/packages/framework/theme/README.md)
+  * [merge-props](https://github.com/microsoft/fluentui-react-native/blob/master/packages/framework/merge-props/README.md)
+  * [memo-cache](https://github.com/microsoft/fluentui-react-native/blob/master/packages/framework/memo-cache/README.md)
 * [Theming](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Theming/Basics.md)
 * [Code of Conduct](https://github.com/microsoft/fluentui-react-native/blob/master/CODE_OF_CONDUCT.md)
 
@@ -35,11 +35,11 @@
   * [Debugging](https://github.com/microsoft/fluentui-react-native/blob/master/apps/fluent-tester/src/E2E/README.md#debugging-e2e-failures-locally)
 
 **Controls**
-* [Checkbox](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Checkbox.mdx)
-* [Button](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Button.mdx)
-* [Link](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Link.mdx)
-* [RadioGroup](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.mdx)
-* [Separator](https://github.com/nabil-k/fluentui-react-native/blob/master/docs/pages/Components/Separator.mdx)
+* [Checkbox](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Checkbox.mdx)
+* [Button](https://github.com/microsoft/fluentui-react-native/blob/master/packages/experimental/Button/SPEC.md)
+* [Link](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Link.mdx)
+* [RadioGroup](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.mdx)
+* [Separator](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Separator.mdx)
 
 **External Resources**
 * [Fluent UI](https://github.com/microsoft/fluentui) ↗
