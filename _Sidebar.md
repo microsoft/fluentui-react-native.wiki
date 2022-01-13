@@ -38,7 +38,7 @@
 * [Checkbox](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Checkbox.mdx)
 * [Button](https://github.com/microsoft/fluentui-react-native/blob/master/packages/experimental/Button/SPEC.md)
 * [Link](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Link.mdx)
-* [RadioGroup](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.mdx)
+* [RadioGroup](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.md)
 * [Separator](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Separator.mdx)
 
 **External Resources**
