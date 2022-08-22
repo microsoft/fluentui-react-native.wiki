@@ -41,6 +41,7 @@
 * [Link](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Link.md)
 * [RadioGroup](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/RadioGroup.md)
 * [Separator](https://github.com/microsoft/fluentui-react-native/blob/master/docs/pages/Components/Separator.md)
+* [Text](https://github.com/microsoft/fluentui-react-native/blob/main/packages/components/text/SPEC.md)
 
 **External Resources**
 * [Fluent UI](https://github.com/microsoft/fluentui) ↗
