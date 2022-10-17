@@ -26,7 +26,6 @@
   * [MacOS](https://github.com/microsoft/fluentui-react-native/blob/master/apps/macos/README.md)
   * [Windows](https://github.com/microsoft/fluentui-react-native/blob/master/apps/windows/README.md)
   * [Win32](https://github.com/microsoft/fluentui-react-native/blob/master/apps/win32/README.md)
-  * [Web](https://github.com/microsoft/fluentui-react-native/blob/master/apps/web/README.md)
 * [Jest Snapshot Testing](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/README.md#jest-snapshot-testing-for-fluentui)
 * [E2E Testing Overview](https://github.com/microsoft/fluentui-react-native/blob/master/apps/fluent-tester/src/E2E/README.md)
   * [Prerequisites](https://github.com/microsoft/fluentui-react-native/blob/master/apps/fluent-tester/src/E2E/README.md#prerequisites)
