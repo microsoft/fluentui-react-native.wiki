@@ -21,10 +21,10 @@
 
 **Tests**
 * [Fluent UI Tester](https://github.com/microsoft/fluentui-react-native/blob/master/apps/fluent-tester/README.md)
-  * [iOS](https://github.com/microsoft/fluentui-react-native/blob/master/apps/ios/README.md)
-  * [Android](https://github.com/microsoft/fluentui-react-native/blob/master/apps/android/README.md)
-  * [MacOS](https://github.com/microsoft/fluentui-react-native/blob/master/apps/macos/README.md)
-  * [Windows](https://github.com/microsoft/fluentui-react-native/blob/master/apps/windows/README.md)
+  * [iOS](https://github.com/microsoft/fluentui-react-native/blob/main/apps/fluent-tester/docs/ios.md)
+  * [Android](https://github.com/microsoft/fluentui-react-native/blob/main/apps/fluent-tester/docs/android.md)
+  * [MacOS](https://github.com/microsoft/fluentui-react-native/blob/main/apps/fluent-tester/docs/macos.md)
+  * [Windows](https://github.com/microsoft/fluentui-react-native/blob/main/apps/fluent-tester/docs/windows.md)
   * [Win32](https://github.com/microsoft/fluentui-react-native/blob/master/apps/win32/README.md)
 * [Jest Snapshot Testing](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/README.md#jest-snapshot-testing-for-fluentui)
 * [E2E Testing Overview](https://github.com/microsoft/fluentui-react-native/blob/master/apps/fluent-tester/src/E2E/README.md)
