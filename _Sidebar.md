@@ -38,6 +38,7 @@
 * [Badge](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Badge/SPEC.md)
 * [Button](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Button/SPEC.md)
 * [Checkbox](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Checkbox/SPEC.md)
+* [Link](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Link/SPEC.md)
 * [Menu](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Menu/SPEC.md)
 * [Notification](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Notification/SPEC.md)
 * [Text](https://github.com/microsoft/fluentui-react-native/blob/main/packages/components/text/SPEC.md)
