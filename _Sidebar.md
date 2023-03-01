@@ -38,9 +38,12 @@
 * [Badge](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Badge/SPEC.md)
 * [Button](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Button/SPEC.md)
 * [Checkbox](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Checkbox/SPEC.md)
+* [Divider](https://github.com/microsoft/fluentui-react-native/blob/main/packages/experimental/Divider/SPEC.md)
 * [Link](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Link/SPEC.md)
 * [Menu](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Menu/SPEC.md)
 * [Notification](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Notification/SPEC.md)
+* [Spinner](https://github.com/microsoft/fluentui-react-native/blob/main/packages/experimental/Spinner/SPEC.md)
+* [Switch](https://github.com/microsoft/fluentui-react-native/blob/main/packages/experimental/Switch/SPEC.md)
 * [Text](https://github.com/microsoft/fluentui-react-native/blob/main/packages/components/text/SPEC.md)
 
 **External Resources**
