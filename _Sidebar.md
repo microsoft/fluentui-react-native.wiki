@@ -44,6 +44,7 @@
 * [Notification](https://github.com/microsoft/fluentui-react-native/blob/master/packages/components/Notification/SPEC.md)
 * [Spinner](https://github.com/microsoft/fluentui-react-native/blob/main/packages/experimental/Spinner/SPEC.md)
 * [Switch](https://github.com/microsoft/fluentui-react-native/blob/main/packages/experimental/Switch/SPEC.md)
+* [TabList](https://github.com/microsoft/fluentui-react-native/blob/main/packages/components/TabList/SPEC.md)
 * [Text](https://github.com/microsoft/fluentui-react-native/blob/main/packages/components/text/SPEC.md)
 
 **External Resources**
